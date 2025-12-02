@@ -10,6 +10,6 @@ export default defineNitroConfig({
   //   deployConfig: true,
   //   nodeCompat: true,
   // },
-  // preset: "nitro",
-  // compatibilityDate: "2024-05-07",
+  preset: "netlify",
+  compatibilityDate: "2024-05-07",
 });
